@@ -1,4 +1,5 @@
 Welcome to the ToolsForKFIV wiki!
 
-Here you can find a list of file formats in the game data and C-Style-ish documentation for each of them.
+* [Format Dictionary](https://github.com/TheStolenBattenberg/ToolsForKFIV/wiki/Format-Dictionary)
+* * DAT [1](https://github.com/TheStolenBattenberg/ToolsForKFIV/wiki/DAT1)
 
