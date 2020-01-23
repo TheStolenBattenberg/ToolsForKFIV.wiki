@@ -6,17 +6,17 @@ Simple archive format containing a table with file paths, offsets and size. The 
 ```c
 typedef struct
 {
-    char name[52];
-    uint length;
-    uint lengthPadded;
-    uint offset;
+    char name[52];        //Fixed length string with path & name of file.
+    uint length;          //Length of the file
+    uint lengthPadded;    //Length of the file padded to a multiple of 32K bytes
+    uint offset;          //Offset to the file from the beginning of the archive
 } File;
 
 typedef struct
 {
-    uint fileLength;
-    uint numFile;
-    byte padding[56];
+    uint fileLength;      //Total length of the DAT
+    uint numFile;         //Number of files in the dat
+    byte padding[56];     //56 Zero'ed bytes
 } Header;
 ```
 
