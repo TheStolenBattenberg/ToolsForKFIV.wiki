@@ -2,7 +2,7 @@
 Behold a listing for each of the file formats used in King's Field IV
 
 ## Notes
-When more than one file type uses the extension, the format name will be followed by two links with the index before each explanation. If a file format doesn't have an extension (e.g its in a container like MAP) one will be given using UF#, where UF = Unknown Format and # is a number.
+When more than one file type uses the extension, the format name will be followed by multiple links with the index before each explanation. If a file format doesn't have an extension (e.g its in a container like MAP) one will be given using UF#, where UF = Unknown Format and # is a number.
 
 ### DAT [1], [2], [3]
 * [1] Archive format used to store all game data
