@@ -31,7 +31,7 @@ When more than one file type uses the extension, the format name will be followe
 * ???
 
 ### OMD
-* ???
+* Alternative version of OM2, with 16-bit fixed point vertices and more
 
 ### TMR [1], [2]
 * [1] Identical to TM2
