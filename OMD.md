@@ -8,7 +8,7 @@ typedef struct
 {
     uint lenFile;        //Total length of the OMD
     ushort numMesh;      //Total number of meshes
-    ushort numUkn06;     //???
+    ushort numTriangle;  //Total number of triangles
     uint numVertex;      //Total number of vertices
     uint offUkn0C;       //Offset to ???
 } Header;
