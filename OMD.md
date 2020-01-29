@@ -10,7 +10,7 @@ typedef struct
     ushort numMesh;      //Total number of meshes
     ushort numTriangle;  //Total number of triangles
     uint numVertex;      //Total number of vertices
-    uint offUkn0C;       //Offset to ???
+    uint offUkn0C;       //Offset to ???. 0'ed When non existent
 } Header;
 
 typedef struct {
@@ -28,23 +28,19 @@ typedef struct
     GIFPacket ukn30;     //???
     GIFPacket ukn40;     //???
     GIFPacket ukn50;     //???
-    DMAHeader ukn60;     //???
+    DMAHeader ukn60;     //???. Contains length of the following 
     byte numVertex;      //Number of vertices in the tristrip
-    byte[] ukn71;        //Length 15: ???
-    DMAHeader ukn80;     //???
+    byte[] ukn71;        //Length 15: ??? (Vertex Format?)
+    DMAHeader ukn80;     //???. Contains length of the following 
     Vertex[] vertices;   //Length 32 * numVertex
     byte[] uknEof;       //Length 16: ???
 } Tristrip;
 
 typedef struct
 {
-    byte[] ukn00;        //Length 12: ???
-    uint ukn0C;          //??? (so far always 0s)
-    float ukn10;         //???
-    float ukn14;         //???
-    float ukn18;         //???
-    float ukn1C;         //???
-    float ukn20;         //???
+    Vector3 translation; //Translation of the mesh
+    Vector3 rotation;    //Rotation of the mesh
+    Vector3 scale;       //Scale of the mesh
     uint offTristrips;   //Offset to this meshes tristrips
     uint numTristrips;   //Number of tristrips in the mesh
     uint ukn2C;          //???
