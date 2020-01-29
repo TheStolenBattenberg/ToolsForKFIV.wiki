@@ -22,14 +22,16 @@ typedef struct {
 
 typedef struct
 {
-    byte[] ukn00;        //Length 32: ???
+    byte[] ukn00;        //Length 16: ???
+    DMAHeader ukn10;     //???. Contains length of the following 
     GIFPacket ukn20;     //???
     GIFPacket ukn30;     //???
     GIFPacket ukn40;     //???
     GIFPacket ukn50;     //???
-    byte[] ukn60;        //Length 16: ???
+    DMAHeader ukn60;     //???
     byte numVertex;      //Number of vertices in the tristrip
-    byte[] ukn71;        //Length 31: ???
+    byte[] ukn71;        //Length 15: ???
+    DMAHeader ukn80;     //???
     Vertex[] vertices;   //Length 32 * numVertex
     byte[] uknEof;       //Length 16: ???
 } Tristrip;
