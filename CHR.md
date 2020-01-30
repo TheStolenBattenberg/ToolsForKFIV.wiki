@@ -1,6 +1,6 @@
 # CHR File Format
 
-A container format for characters and some intractable objects. Only has a header and the rest is a binary dump.
+A container format for characters and some interactive objects. Only has a header and the rest is a binary dump.
 
 ### C Style Documentation
 ```c
