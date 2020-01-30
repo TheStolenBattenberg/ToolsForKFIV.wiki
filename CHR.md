@@ -6,7 +6,7 @@ A container format for characters and some interactive objects. Only has a heade
 ```c
 typedef struct
 {
-    uint ukn00;    //Always seems to be 0x05000000
+    uint ukn00;    //Always seems to be 0x00050000
     uint offOM2;   //Offset to a OM2 file
     uint offMIX;   //Offset to a MIX file
     uint offTX2;   //Offset to a TX2 file
