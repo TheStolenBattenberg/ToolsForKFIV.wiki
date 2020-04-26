@@ -23,17 +23,20 @@ typedef struct
     ushort numObjectA;            //Number of OMD & TX2 pairs in the ObjectA chunk
     ushort numObjectB;            //Number of OM2 & TX2 pairs in the ObjectB chunk
     ushort numObjectCollision;    //Number of CSK in the ObjectCollision chunk
-    ushort numUnknownA;           //Number of UKF0 in the UknownA Chunk
+    ushort numUnknownA;           //Number of UKF0 in the UnknownA Chunk
     ushort numUnknownB;           //Number of whatever data was in this chunk (always 0)
     ushort numItem;               //Number of OMD & TX2 pairs in the Item chunk
     ushort numStructPiece;        //Number of Piece structures at 0x17C0
     ushort numStructUknC;         //Number of UnknownStructC
+    ushort numStructUknD;         //Number of UnknownStructD
+    ushort numStructUknE;         //Number of UnknownStructE
+    ushort numStructItem;         //Number of item structures
 
-    byte ukn30[48];               //No idea what the last 48 bytes are. Maybe related to the structures that follow.
+    byte ukn46[26];               //No idea what the last 26 bytes are.
 } Header;
 ```
 
-At offset 60h is a list of an unknown structure type. There are 33 entries each 32 bytes long. (33 is an odd number?)
+At offset 60h is a list of an unknown structure type. There are 33 entries each 32 bytes long.
 ```c
 typedef struct
 {
@@ -59,12 +62,20 @@ typedef struct
 
 At offset 17C0h is a list of structures that define the layout of the level geometry. Length is variable, worked out with 128 * numStructPiece
 
+I'm nearly willing to bet that one of those bounding boxes are what keeps the enemies from leaving there area.
+
 ```c
 typedef struct
 {
-    float4 Position;
-    float4 Rotation;
-    float4 Scale;
+    float4 Position;         //Position of the map piece
+    float4 Rotation;         //Rotation of the map piece
+    float4 Scale;            //Scale of the map piece
+    byte rMesh[8];           //Render Mesh Object (ushort type : ushort index : uint unknown)
+    byte cMesh[8];           //Collision Mesh Object (ushort type : ushort index : uint unknown)
+    float4 meshMinAABB;      //First corner of the mesh bounding box
+    float4 meshMaxAABB;      //Second corner of the mesh bounding box
+    float4 cMeshMinAABB;     //First corner of the cmesh bounding box
+    float4 cMeshMaxAABB;     //Second corner of the cmesh bounding box
 } StructPiece;
 ```
 
