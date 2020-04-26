@@ -1,6 +1,6 @@
 # MAP File Format
 
-Bundled map data (Mesh, Collision, Texture, Coordinates etc...) 
+Bundled map data (Mesh, Collision, Texture, Coordinates etc...). Big props to Chatterskull over on reddit, for analyzing collision and piece transform/layout data.
 
 ### C Style Documentation
 The Header of the MAP format contains a list of offsets to different chunks of data that make up a KFIV level, it is 96 bytes long.
@@ -27,7 +27,7 @@ typedef struct
     ushort numUnknownB;           //Number of whatever data was in this chunk (always 0)
     ushort numItem;               //Number of OMD & TX2 pairs in the Item chunk
     ushort numStructPiece;        //Number of Piece structures at 0x17C0
-    ushort numStructUkn;          //Number of an unknown structure
+    ushort numStructUknC;         //Number of UnknownStructC
 
     byte ukn30[48];               //No idea what the last 48 bytes are. Maybe related to the structures that follow.
 } Header;
@@ -57,7 +57,7 @@ typedef struct
 } UnknownSectionA;
 ```
 
-At offset 17C0h is a list of structures that define the layout of the level geometry. Length is variable, based on numStructPiece in header * 128
+At offset 17C0h is a list of structures that define the layout of the level geometry. Length is variable, worked out with 128 * numStructPiece
 
 ```c
 typedef struct
@@ -68,4 +68,14 @@ typedef struct
 } StructPiece;
 ```
 
+Afterwards, comes a list of unknown structures. Length is variable, and is worked out with 64 * numStructUknC
+```c
+typedef struct
+{
+    byte ukn00[64];
+} UnknownStructC;
+```
+
+
 ### Tools
+MAPUnpack
