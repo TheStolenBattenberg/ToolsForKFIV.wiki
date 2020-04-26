@@ -1,6 +1,6 @@
 # MAP File Format
 
-Bundled map data (Mesh, Collision, Texture, Coordinates etc...). Big props to Chatterskull over on reddit, for analyzing collision and piece transform/layout data.
+Bundled map data (Mesh, Collision, Texture, Coordinates etc...). Big props to Chatterskull over on reddit for analyzing and figuring out the collision and piece transform/layout data.
 
 ### C Style Documentation
 The Header of the MAP format contains a list of offsets to different chunks of data that make up a KFIV level, it is 96 bytes long.
