@@ -13,7 +13,7 @@ typedef struct
     uint offChunkObjectA;         //Offset to object mesh & texture (1)
     uint offChunkObjectB;         //Offset to object mesh & texture (2)
     uint offChunkObjectCollision; //Offset to object collisions
-    uint offChunkUnknownA;        //Offset to unknown data chunk
+    uint offChunkUnknownA;        //Offset to unknown data chunk (maybe .mix files, animations)
     uint offChunkUnknownB;        //Offset to unknown data chunk (always 0)
     uint offChunkItem;            //Offset to item mesh & texture
     uint offChunkTexture;         //Offset to piece texture
