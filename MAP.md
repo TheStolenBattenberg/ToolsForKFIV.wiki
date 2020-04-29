@@ -90,6 +90,44 @@ typedef struct
 } UnknownStructC;
 ```
 
+```c
+typedef struct
+{
+    byte ukn00[512];
+} UnknownSectionB;
+```
+
+typedef struct 
+{
+    Vector4 Position;	//Mesh position
+    Vector4 Rotation;	//Mesh rotation
+    Vector4 Scale;		//Mesh scale
+	
+    ushort indUkn30;
+    ushort indUkn32;
+    ushort indCMesh;	//Collision Mesh Index
+    ushort indUkn36;
+	
+    byte ukn38[72];		//Unidentified Bytes
+} StructObject;
+
+typedef struct 
+{
+
+} StructCreature;
+
+typedef struct 
+{
+    Vector4 Position;	//Mesh position
+    Vector4 Rotation;	//Mesh rotation
+    Vector4 Scale;		//Mesh scale
+	
+    ushort indDB;		//Index of the item to give
+    ushort indMesh;		//Index of the mesh inside the map file
+    ushort ukn34;		//Maybe to do with it being a creature drop?
+	
+    byte ukn36[10];		//Unidentified Bytes
+} StructItem;
 
 ### Tools
 MAPUnpack
