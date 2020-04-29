@@ -97,6 +97,7 @@ typedef struct
 } UnknownSectionB;
 ```
 
+```c
 typedef struct 
 {
     Vector4 Position;	//Mesh position
@@ -110,12 +111,16 @@ typedef struct
 	
     byte ukn38[72];		//Unidentified Bytes
 } StructObject;
+```
 
+```c
 typedef struct 
 {
 
 } StructCreature;
+```
 
+```c
 typedef struct 
 {
     Vector4 Position;	//Mesh position
@@ -128,6 +133,7 @@ typedef struct
 	
     byte ukn36[10];		//Unidentified Bytes
 } StructItem;
+```
 
 ### Tools
 MAPUnpack
