@@ -13,8 +13,8 @@ typedef struct
     uint offChunkObjectA;         //Offset to object mesh & texture (1)
     uint offChunkObjectB;         //Offset to object mesh & texture (2)
     uint offChunkObjectCollision; //Offset to object collisions
-    uint offChunkUnknownA;        //Offset to unknown data chunk (maybe .mix files, animations)
-    uint offChunkUnknownB;        //Offset to unknown data chunk (always 0)
+    uint offChunkAnimation;       //Offset to animation chunk (door open etc)
+    uint offChunkUnused;          //Offset to unused chunk (always 0'd)
     uint offChunkItem;            //Offset to item mesh & texture
     uint offChunkTexture;         //Offset to piece texture
     uint offChunkSound;           //Offset to map soundfx (fire etc)
@@ -102,14 +102,14 @@ typedef struct
 {
     Vector4 Position;	//Mesh position
     Vector4 Rotation;	//Mesh rotation
-    Vector4 Scale;		//Mesh scale
+    Vector4 Scale;	//Mesh scale
 	
     ushort indUkn30;
     ushort indUkn32;
     ushort indCMesh;	//Collision Mesh Index
     ushort indUkn36;
 	
-    byte ukn38[72];		//Unidentified Bytes
+    byte ukn38[72];	//Unidentified Bytes
 } StructObject;
 ```
 
@@ -125,13 +125,13 @@ typedef struct
 {
     Vector4 Position;	//Mesh position
     Vector4 Rotation;	//Mesh rotation
-    Vector4 Scale;		//Mesh scale
+    Vector4 Scale;	//Mesh scale
 	
-    ushort indDB;		//Index of the item to give
-    ushort indMesh;		//Index of the mesh inside the map file
-    ushort ukn34;		//Maybe to do with it being a creature drop?
+    ushort indDB;	//Index of the item to give
+    ushort indMesh;	//Index of the mesh inside the map file
+    ushort ukn34;	//Maybe to do with it being a creature drop?
 	
-    byte ukn36[10];		//Unidentified Bytes
+    byte ukn36[10];	//Unidentified Bytes
 } StructItem;
 ```
 
