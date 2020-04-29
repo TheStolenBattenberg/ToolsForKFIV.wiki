@@ -67,15 +67,18 @@ I'm nearly willing to bet that one of those bounding boxes are what keeps the en
 ```c
 typedef struct
 {
-    float4 Position;         //Position of the map piece
-    float4 Rotation;         //Rotation of the map piece
-    float4 Scale;            //Scale of the map piece
-    byte rMesh[8];           //Render Mesh Object (ushort type : ushort index : uint unknown)
-    byte cMesh[8];           //Collision Mesh Object (ushort type : ushort index : uint unknown)
-    float4 meshMinAABB;      //First corner of the mesh bounding box
-    float4 meshMaxAABB;      //Second corner of the mesh bounding box
-    float4 cMeshMinAABB;     //First corner of the cmesh bounding box
-    float4 cMeshMaxAABB;     //Second corner of the cmesh bounding box
+    float4 Position;           //Position of the map piece
+    float4 Rotation;           //Rotation of the map piece
+    float4 Scale;              //Scale of the map piece
+
+    ushort renderMeshIndex;    //index of a OMD file.
+    ushort collisionMeshIndex; //index of a CSK file. 0xFFFF when not present
+    byte   ukn34[12];          //12 Unknown bytes.
+
+    float4 meshMinAABB;        //First corner of the mesh bounding box
+    float4 meshMaxAABB;        //Second corner of the mesh bounding box
+    float4 cMeshMinAABB;       //First corner of the cmesh bounding box
+    float4 cMeshMaxAABB;       //Second corner of the cmesh bounding box
 } StructPiece;
 ```
 
