@@ -23,13 +23,13 @@ typedef struct
     ushort numObjectA;            //Number of OMD & TX2 pairs in the ObjectA chunk
     ushort numObjectB;            //Number of OM2 & TX2 pairs in the ObjectB chunk
     ushort numObjectCollision;    //Number of CSK in the ObjectCollision chunk
-    ushort numUnknownA;           //Number of UKF0 in the UnknownA Chunk
+    ushort numAnimation;          //Number of MIX files
     ushort numUnknownB;           //Number of whatever data was in this chunk (always 0)
     ushort numItem;               //Number of OMD & TX2 pairs in the Item chunk
-    ushort numStructPiece;        //Number of Piece structures at 0x17C0
+    ushort numStructPiece;        //Number of Piece structures
     ushort numStructUknC;         //Number of UnknownStructC
-    ushort numStructUknD;         //Number of UnknownStructD
-    ushort numStructUknE;         //Number of UnknownStructE
+    ushort numStructObject;       //Number of object definition structures
+    ushort numStructCharacter;    //Number of NPC / Creature locations
     ushort numStructItem;         //Number of item structures
 
     byte ukn46[26];               //No idea what the last 26 bytes are.
