@@ -24,7 +24,7 @@ typedef struct
     ushort numObjectB;            //Number of OM2 & TX2 pairs in the ObjectB chunk
     ushort numObjectCollision;    //Number of CSK in the ObjectCollision chunk
     ushort numAnimation;          //Number of MIX files
-    ushort numUnknownB;           //Number of whatever data was in this chunk (always 0)
+    ushort numUnused;             //Number of whatever data was in this chunk (always 0)
     ushort numItem;               //Number of OMD & TX2 pairs in the Item chunk
     ushort numStructPiece;        //Number of Piece structures
     ushort numStructUknC;         //Number of UnknownStructC
