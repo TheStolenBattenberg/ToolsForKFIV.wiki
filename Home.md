@@ -50,7 +50,7 @@ Here is a brief description of each file format found inside the KFIV ISO. You c
 ### _MOD_ [1]:
 * [1] 2D Texture format used in menus
 
-### _ICO_ [1]:
+### _ICO_ [[1](https://github.com/TheStolenBattenberg/ToolsForKFIV/wiki/ICO)]:
 * [1] 3D/2D Icon Format for PS2 Memory Cards
 
 ### _PRM_ [1]:
