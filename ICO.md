@@ -45,6 +45,6 @@ typedef struct {
         }
     }
 } Animation;
-
-Anything after the animation data is probably a texture for the icon, 
 ```
+
+Anything after the animation section will be a texture, in a headerless PSMCT16 format with possible RLE compression.
