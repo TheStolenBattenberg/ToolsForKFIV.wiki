@@ -3,7 +3,7 @@
 King's Field IV/TAC is filled with unused content. From unused files, to unused code it's got the works. Here can be found an extensive list of unused content that has been found.
 
 Sections:
-1.  [Unused Items](https://github.com/TheStolenBattenberg/ToolsForKFIV/wiki/INFO%3A-Unused-Content/_edit#items)
+1.  [Unused Items](https://github.com/TheStolenBattenberg/ToolsForKFIV/wiki/INFO%3A-Unused-Content/#items)
 2. Unused Equipment
 
 ### _Items_:
